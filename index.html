@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Perokok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form id="form">
+        <div>
+            <h1>Survey Perokok</h1>
+            <p>Pendataan perokok warga Depok</p>
+            <div></div>
+            <p>koda@mail.com <span>Switch account</span></p>
+            <a href="submission.html">Lihat hasil survey</a>
+            <p>*Required</p>
+        </div>
+        <div>
+            <label>Siapa nama anda?</label>
+            <input type="text" name="nama" id="nama" placeholder="Your answer">
+        </div>
+        <div>
+            <label>Berapa umur anda?</label>
+            <input type="number" name="umur" id="umur" placeholder="Your answer">
+        </div>
+        <div>
+            <label for="gender">Apa jenis kelamin anda?</label>
+            <div>
+                <input name="gender" type="radio" id="laki-laki" value="laki-laki">
+                <label for="laki-laki">laki-laki</label>
+                <input name="gender" type="radio" id="perempuan" value="perempuan">
+                <label for="perempuan">Perempuan</label>
+            </div>
+        </div>
+        <div>
+            <label for="isPerokok">Apakah anda perokok?</label>
+            <div>
+                <input name="perokok" type="radio" id="perokok" value="Ya">
+                <label for="perokok">Ya</label>
+                <input name="perokok" type="radio" id="tidakperokok" value="Tidak">
+                <label for="tidakperokok">Tidak</label>
+            </div>
+        </div>
+        <div>
+            <label>Jika anda perokok, rokok apa yang anda pernah coba?</label>
+            <div>
+                <input type="checkbox" id="gudanggaram" value="Gudang-garam">
+                <label for="gudanggaram">Gudang Garam Filter</label>
+            </div>
+            <div>
+                <input type="checkbox" id="LS" value="Lucky-strike">
+                <label for="LS">Lucky Strike</label>
+            </div>
+            <div>
+                <input type="checkbox" id="marl" value="Marlboro">
+                <label for="marl">Marlboro</label>
+            </div>
+            <div>
+                <input type="checkbox" id="Esse" value="Esse">
+                <label for="Esse">Esse</label>
+            </div>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Clear form</button>
+        </div>
+    </form>
+    <script src="script.js  "></script>
+</body>
+</html>

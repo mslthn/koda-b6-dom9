@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submission</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="submission">
+        <div>
+            <h1>Hasil Survey Perokok</h1>
+            <p>Pendataan perokok warga Depok</p>
+            <div></div>
+            <p>koda@mail.com <span>Switch account</span></p>
+            <a href="index.html">Kembali ke form</a>
+        </div>
+    </div>
+    <table id="table">
+        <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Umur</th>
+            <th>Gender</th>
+            <th>Perokok</th>
+            <th>Rokok yang Pernah Dicoba</th>
+        </tr>
+    </table>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const table = document.querySelector("#table");
+            const surveys = JSON.parse(localStorage.getItem("surveyData")) || [];
+
+            surveys.forEach((data, index) => {
+                const tr = document.createElement("tr");
+
+                const tdNo = document.createElement("td");
+                tdNo.textContent = index + 1;
+
+                const tdNama = document.createElement("td");
+                tdNama.textContent = data.nama;
+                const tdUmur = document.createElement("td");
+                tdUmur.textContent = data.umur;
+                const tdGender = document.createElement("td");
+                tdGender.textContent = data.gender;
+                const tdPerokok = document.createElement("td");
+                tdPerokok.textContent = data.perokok;
+                const tdRokok = document.createElement("td");
+                tdRokok.textContent = data.rokok.length > 0 ? data.rokok.join(", ") : "-";
+
+                tr.appendChild(tdNo);
+                tr.appendChild(tdNama);
+                tr.appendChild(tdUmur);
+                tr.appendChild(tdGender);
+                tr.appendChild(tdPerokok);
+                tr.appendChild(tdRokok);
+
+                table.appendChild(tr);
+            });
+        });
+    </script>
+</body>
+
+</html>
